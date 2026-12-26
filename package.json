@@ -40,6 +40,6 @@
   "homepage": "https://github.com/rjbsantos/AgentForge-Harness-Kit#readme",
   "devDependencies": {
     "@types/node": "^20.19.43",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
